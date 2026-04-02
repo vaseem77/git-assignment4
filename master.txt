@@ -1,1 +1,2 @@
 This is master file
+New private feature added
